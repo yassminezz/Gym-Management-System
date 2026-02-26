@@ -1,0 +1,1259 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\projects\\Gym Management System\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\services\\authenticationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\services\\authenticationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\controllers\\trainercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\controllers\\trainercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\services\\trainerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\services\\trainerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\services\\itrainerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\services\\itrainerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\repositories\\trainersubscriptionrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\repositories\\trainersubscriptionrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\models\\trainersubscription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\models\\trainersubscription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\repositories\\itrainersubscriptionrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\repositories\\itrainersubscriptionrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\controllers\\subscriptioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\controllers\\subscriptioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\services\\subscriptionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\services\\subscriptionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\controllers\\dietplancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\controllers\\dietplancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\controllers\\clientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\controllers\\clientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\migrations\\20260219193230_userconfirm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\migrations\\20260219193230_userconfirm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\models\\gender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\models\\gender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\models\\trainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\models\\trainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\controllers\\chatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\controllers\\chatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\services\\adminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\services\\adminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\repositories\\paymentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\repositories\\paymentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\services\\paymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\services\\paymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\controllers\\paymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\controllers\\paymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\repositories\\trainerrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\repositories\\trainerrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\services\\chatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\services\\chatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\models\\chatmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\models\\chatmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\dto\\chatmessagedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\dto\\chatmessagedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\repositories\\chatroomrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\repositories\\chatroomrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\repositories\\clientrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\repositories\\clientrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\models\\chatroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\models\\chatroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\services\\ipaymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\services\\ipaymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\repositories\\ipaymentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\repositories\\ipaymentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\dto\\chatroomsidebardto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\dto\\chatroomsidebardto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\services\\ichatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\services\\ichatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\dto\\sendmessagedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\dto\\sendmessagedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\dto\\chatroomdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\dto\\chatroomdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\models\\subscriptionstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\models\\subscriptionstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\dto\\trainerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\dto\\trainerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\services\\clientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\services\\clientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\services\\iclientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\services\\iclientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\dto\\clientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\dto\\clientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\repositories\\iclientrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\repositories\\iclientrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\repositories\\itrainerrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\repositories\\itrainerrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\dto\\fileuploaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\dto\\fileuploaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\dto\\healthprofiledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\dto\\healthprofiledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\dto\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\dto\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\services\\idietplanservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\services\\idietplanservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\services\\dietplanservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\services\\dietplanservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\models\\dietplan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\models\\dietplan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\services\\isubscriptionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\services\\isubscriptionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\models\\clientdietplan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\models\\clientdietplan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\models\\dietmeal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\models\\dietmeal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\migrations\\20260215204433_photos2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\migrations\\20260215204433_photos2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\gym management system.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\gym management system.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\models\\chatfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\models\\chatfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\services\\iauthenticationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\services\\iauthenticationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\dto\\paymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\dto\\paymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\repositories\\dietmealrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\repositories\\dietmealrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\services\\iadminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\services\\iadminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\repositories\\inotificationrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\repositories\\inotificationrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\repositories\\notificationrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\repositories\\notificationrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\services\\notificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\services\\notificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\migrations\\20260215063144_migo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\migrations\\20260215063144_migo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\migrations\\20260215170611_datetime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\migrations\\20260215170611_datetime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\migrations\\20260215163946_email.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\migrations\\20260215163946_email.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\migrations\\20260215203754_photos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\migrations\\20260215203754_photos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|f:\\projects\\gym management system\\gym management system\\migrations\\20260219022741_chat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11C28AE-3462-131A-669A-081192B80D17}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\migrations\\20260219022741_chat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 296,
+          "SelectedChildIndex": 14,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ChatController.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Controllers\\ChatController.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Controllers\\ChatController.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Controllers\\ChatController.cs",
+              "RelativeToolTip": "Gym Management System\\Controllers\\ChatController.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAcwDwAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T21:46:25.111Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{6324226f-61b6-4f28-92ee-18d4b5fe1e48}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:5:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:3:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ITrainerService.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Services\\ITrainerService.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Services\\ITrainerService.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Services\\ITrainerService.cs",
+              "RelativeToolTip": "Gym Management System\\Services\\ITrainerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T22:52:24.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TrainerController.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Controllers\\TrainerController.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Controllers\\TrainerController.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Controllers\\TrainerController.cs",
+              "RelativeToolTip": "Gym Management System\\Controllers\\TrainerController.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAiwGkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T22:47:52.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthenticationService.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Services\\AuthenticationService.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Services\\AuthenticationService.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Services\\AuthenticationService.cs",
+              "RelativeToolTip": "Gym Management System\\Services\\AuthenticationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T15:46:51.729Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "JwtService.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Services\\JwtService.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Services\\JwtService.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Services\\JwtService.cs",
+              "RelativeToolTip": "Gym Management System\\Services\\JwtService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T17:22:23.883Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\appsettings.json",
+              "RelativeDocumentMoniker": "Gym Management System\\appsettings.json",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\appsettings.json",
+              "RelativeToolTip": "Gym Management System\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-09T21:55:04.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TrainerSubscriptionRepo.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Repositories\\TrainerSubscriptionRepo.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Repositories\\TrainerSubscriptionRepo.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Repositories\\TrainerSubscriptionRepo.cs",
+              "RelativeToolTip": "Gym Management System\\Repositories\\TrainerSubscriptionRepo.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAgwDcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T02:06:09.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TrainerSubscription.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Models\\TrainerSubscription.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Models\\TrainerSubscription.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Models\\TrainerSubscription.cs",
+              "RelativeToolTip": "Gym Management System\\Models\\TrainerSubscription.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAswAoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T00:36:51.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TrainerService.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Services\\TrainerService.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Services\\TrainerService.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Services\\TrainerService.cs",
+              "RelativeToolTip": "Gym Management System\\Services\\TrainerService.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAEwIEAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T22:48:30.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ITrainerSubscriptionRepo.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Repositories\\ITrainerSubscriptionRepo.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Repositories\\ITrainerSubscriptionRepo.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Repositories\\ITrainerSubscriptionRepo.cs",
+              "RelativeToolTip": "Gym Management System\\Repositories\\ITrainerSubscriptionRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T19:48:45.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Controllers\\AuthController.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Gym Management System\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAYwDgAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T20:28:48.145Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SubscriptionService.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Services\\SubscriptionService.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Services\\SubscriptionService.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Services\\SubscriptionService.cs",
+              "RelativeToolTip": "Gym Management System\\Services\\SubscriptionService.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAAAGwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T21:12:32.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Services\\EmailService.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Services\\EmailService.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Services\\EmailService.cs",
+              "RelativeToolTip": "Gym Management System\\Services\\EmailService.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA3wBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T06:37:26.776Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DietPlanController.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Controllers\\DietPlanController.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Controllers\\DietPlanController.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Controllers\\DietPlanController.cs",
+              "RelativeToolTip": "Gym Management System\\Controllers\\DietPlanController.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAcwDoAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T06:09:11.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SubscriptionController.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Controllers\\SubscriptionController.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Controllers\\SubscriptionController.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Controllers\\SubscriptionController.cs",
+              "RelativeToolTip": "Gym Management System\\Controllers\\SubscriptionController.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAkwDsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T01:03:39.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ClientController.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Controllers\\ClientController.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Controllers\\ClientController.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Controllers\\ClientController.cs",
+              "RelativeToolTip": "Gym Management System\\Controllers\\ClientController.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAYwIkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T23:04:39.888Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\DTO\\UserDto.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\DTO\\UserDto.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\DTO\\UserDto.cs",
+              "RelativeToolTip": "Gym Management System\\DTO\\UserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T15:01:38.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "20260219193230_userConfirm.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Migrations\\20260219193230_userConfirm.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Migrations\\20260219193230_userConfirm.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Migrations\\20260219193230_userConfirm.cs",
+              "RelativeToolTip": "Gym Management System\\Migrations\\20260219193230_userConfirm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T19:32:31.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Gender.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Models\\Gender.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Models\\Gender.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Models\\Gender.cs",
+              "RelativeToolTip": "Gym Management System\\Models\\Gender.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T18:41:12.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "User.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Models\\User.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Models\\User.cs",
+              "RelativeToolTip": "Gym Management System\\Models\\User.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAuwA0AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T02:25:44.193Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Trainer.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Models\\Trainer.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Models\\Trainer.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Models\\Trainer.cs",
+              "RelativeToolTip": "Gym Management System\\Models\\Trainer.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAUwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T20:33:35.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Client.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Models\\Client.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Models\\Client.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Models\\Client.cs",
+              "RelativeToolTip": "Gym Management System\\Models\\Client.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAUwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T04:03:27.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AdminService.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Services\\AdminService.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Services\\AdminService.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Services\\AdminService.cs",
+              "RelativeToolTip": "Gym Management System\\Services\\AdminService.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwBoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T21:42:18.878Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Models\\Payment.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Models\\Payment.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Models\\Payment.cs",
+              "RelativeToolTip": "Gym Management System\\Models\\Payment.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAADwvxYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T05:52:05.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "PaymentRepo.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Repositories\\PaymentRepo.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Repositories\\PaymentRepo.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Repositories\\PaymentRepo.cs",
+              "RelativeToolTip": "Gym Management System\\Repositories\\PaymentRepo.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAqwDoAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T03:39:14.806Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "PaymentService.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Services\\PaymentService.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Services\\PaymentService.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Services\\PaymentService.cs",
+              "RelativeToolTip": "Gym Management System\\Services\\PaymentService.cs",
+              "ViewState": "AgIAAKoAAAAAAAAAAAAUwL4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T05:54:36.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "PaymentController.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Controllers\\PaymentController.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Controllers\\PaymentController.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Controllers\\PaymentController.cs",
+              "RelativeToolTip": "Gym Management System\\Controllers\\PaymentController.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAAAEQAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T05:49:41.607Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "TrainerRepo.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Repositories\\TrainerRepo.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Repositories\\TrainerRepo.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Repositories\\TrainerRepo.cs",
+              "RelativeToolTip": "Gym Management System\\Repositories\\TrainerRepo.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAA+wDoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T22:48:50.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ChatService.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Services\\ChatService.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Services\\ChatService.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Services\\ChatService.cs",
+              "RelativeToolTip": "Gym Management System\\Services\\ChatService.cs",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAAAIgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T21:48:14.557Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ChatMessage.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Models\\ChatMessage.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Models\\ChatMessage.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Models\\ChatMessage.cs",
+              "RelativeToolTip": "Gym Management System\\Models\\ChatMessage.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAYwBEAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T22:20:18.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ChatMessageDto.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\DTO\\ChatMessageDto.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\DTO\\ChatMessageDto.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\DTO\\ChatMessageDto.cs",
+              "RelativeToolTip": "Gym Management System\\DTO\\ChatMessageDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T21:56:34.828Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ClientRepo.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Repositories\\ClientRepo.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Repositories\\ClientRepo.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Repositories\\ClientRepo.cs",
+              "RelativeToolTip": "Gym Management System\\Repositories\\ClientRepo.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAiwCYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T16:24:23.973Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ChatRoomRepo.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Repositories\\ChatRoomRepo.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Repositories\\ChatRoomRepo.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Repositories\\ChatRoomRepo.cs",
+              "RelativeToolTip": "Gym Management System\\Repositories\\ChatRoomRepo.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAawEAAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T20:29:55.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Data\\AppDbContext.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Gym Management System\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAAAC0AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T02:24:00.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ChatRoom.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Models\\ChatRoom.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Models\\ChatRoom.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Models\\ChatRoom.cs",
+              "RelativeToolTip": "Gym Management System\\Models\\ChatRoom.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAcwA8AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T22:19:31.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Services\\UserService.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Services\\UserService.cs",
+              "RelativeToolTip": "Gym Management System\\Services\\UserService.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAqwFAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T01:25:35.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "IpaymentService.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Services\\IpaymentService.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Services\\IpaymentService.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Services\\IpaymentService.cs",
+              "RelativeToolTip": "Gym Management System\\Services\\IpaymentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T03:10:19.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "IPaymentRepo.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Repositories\\IPaymentRepo.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Repositories\\IPaymentRepo.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Repositories\\IPaymentRepo.cs",
+              "RelativeToolTip": "Gym Management System\\Repositories\\IPaymentRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAIwAwAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T02:16:33.863Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "20260219022741_chat.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Migrations\\20260219022741_chat.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Migrations\\20260219022741_chat.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Migrations\\20260219022741_chat.cs",
+              "RelativeToolTip": "Gym Management System\\Migrations\\20260219022741_chat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T02:27:42.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "SendMessageDto.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\DTO\\SendMessageDto.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\DTO\\SendMessageDto.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\DTO\\SendMessageDto.cs",
+              "RelativeToolTip": "Gym Management System\\DTO\\SendMessageDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T21:47:00.32Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "IChatService.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Services\\IChatService.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Services\\IChatService.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Services\\IChatService.cs",
+              "RelativeToolTip": "Gym Management System\\Services\\IChatService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T19:39:57.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "ChatRoomSidebarDto.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\DTO\\ChatRoomSidebarDto.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\DTO\\ChatRoomSidebarDto.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\DTO\\ChatRoomSidebarDto.cs",
+              "RelativeToolTip": "Gym Management System\\DTO\\ChatRoomSidebarDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T23:19:09.329Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "SubscriptionStatus.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Models\\SubscriptionStatus.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Models\\SubscriptionStatus.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Models\\SubscriptionStatus.cs",
+              "RelativeToolTip": "Gym Management System\\Models\\SubscriptionStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T22:18:42.022Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "ChatRoomDto.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\DTO\\ChatRoomDto.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\DTO\\ChatRoomDto.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\DTO\\ChatRoomDto.cs",
+              "RelativeToolTip": "Gym Management System\\DTO\\ChatRoomDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T19:46:43.193Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "TrainerDto.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\DTO\\TrainerDto.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\DTO\\TrainerDto.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\DTO\\TrainerDto.cs",
+              "RelativeToolTip": "Gym Management System\\DTO\\TrainerDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T22:44:40.595Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "ClientService.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Services\\ClientService.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Services\\ClientService.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Services\\ClientService.cs",
+              "RelativeToolTip": "Gym Management System\\Services\\ClientService.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAowHIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T01:45:17.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "IClientService.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Services\\IClientService.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Services\\IClientService.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Services\\IClientService.cs",
+              "RelativeToolTip": "Gym Management System\\Services\\IClientService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAmwBkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T01:46:51.726Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "ClientDto.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\DTO\\ClientDto.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\DTO\\ClientDto.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\DTO\\ClientDto.cs",
+              "RelativeToolTip": "Gym Management System\\DTO\\ClientDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T15:01:47.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "IClientRepo.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Repositories\\IClientRepo.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Repositories\\IClientRepo.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Repositories\\IClientRepo.cs",
+              "RelativeToolTip": "Gym Management System\\Repositories\\IClientRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T07:00:34.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "ITrainerRepo.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Repositories\\ITrainerRepo.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Repositories\\ITrainerRepo.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Repositories\\ITrainerRepo.cs",
+              "RelativeToolTip": "Gym Management System\\Repositories\\ITrainerRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T16:28:25.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "FileUploadDto.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\DTO\\FileUploadDto.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\DTO\\FileUploadDto.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\DTO\\FileUploadDto.cs",
+              "RelativeToolTip": "Gym Management System\\DTO\\FileUploadDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T23:39:48.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "HealthProfileDto.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\DTO\\HealthProfileDto.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\DTO\\HealthProfileDto.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\DTO\\HealthProfileDto.cs",
+              "RelativeToolTip": "Gym Management System\\DTO\\HealthProfileDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T23:07:00.641Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "AuthResponseDto.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\DTO\\AuthResponseDto.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\DTO\\AuthResponseDto.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\DTO\\AuthResponseDto.cs",
+              "RelativeToolTip": "Gym Management System\\DTO\\AuthResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T21:24:31.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "IDietPlanService.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Services\\IDietPlanService.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Services\\IDietPlanService.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Services\\IDietPlanService.cs",
+              "RelativeToolTip": "Gym Management System\\Services\\IDietPlanService.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAA3wBIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T02:25:04.838Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "DietPlanService.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Services\\DietPlanService.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Services\\DietPlanService.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Services\\DietPlanService.cs",
+              "RelativeToolTip": "Gym Management System\\Services\\DietPlanService.cs",
+              "ViewState": "AgIAAJAAAAAAAAAAAAAAAJoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T19:49:18.895Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Controllers\\UserController.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Gym Management System\\Controllers\\UserController.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAwwEUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T06:08:17.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "ISubscriptionService.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Services\\ISubscriptionService.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Services\\ISubscriptionService.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Services\\ISubscriptionService.cs",
+              "RelativeToolTip": "Gym Management System\\Services\\ISubscriptionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T21:19:34.732Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "DietPlan.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Models\\DietPlan.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Models\\DietPlan.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Models\\DietPlan.cs",
+              "RelativeToolTip": "Gym Management System\\Models\\DietPlan.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAzwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T00:34:38.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "DietMeal.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Models\\DietMeal.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Models\\DietMeal.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Models\\DietMeal.cs",
+              "RelativeToolTip": "Gym Management System\\Models\\DietMeal.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAowBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T00:34:56.393Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "ClientDietPlan.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Models\\ClientDietPlan.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Models\\ClientDietPlan.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Models\\ClientDietPlan.cs",
+              "RelativeToolTip": "Gym Management System\\Models\\ClientDietPlan.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAgwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T00:35:18.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "Gym Management System.csproj",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Gym Management System.csproj",
+              "RelativeDocumentMoniker": "Gym Management System\\Gym Management System.csproj",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Gym Management System.csproj",
+              "RelativeToolTip": "Gym Management System\\Gym Management System.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-15T20:34:23.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "20260215204433_photos2.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Migrations\\20260215204433_photos2.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Migrations\\20260215204433_photos2.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Migrations\\20260215204433_photos2.cs",
+              "RelativeToolTip": "Gym Management System\\Migrations\\20260215204433_photos2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T20:44:33.395Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "20260215203754_photos.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Migrations\\20260215203754_photos.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Migrations\\20260215203754_photos.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Migrations\\20260215203754_photos.cs",
+              "RelativeToolTip": "Gym Management System\\Migrations\\20260215203754_photos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T20:37:54.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "ChatFile.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Models\\ChatFile.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Models\\ChatFile.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Models\\ChatFile.cs",
+              "RelativeToolTip": "Gym Management System\\Models\\ChatFile.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T20:43:57.302Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "20260215170611_datetime.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Migrations\\20260215170611_datetime.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Migrations\\20260215170611_datetime.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Migrations\\20260215170611_datetime.cs",
+              "RelativeToolTip": "Gym Management System\\Migrations\\20260215170611_datetime.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T17:06:12.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "20260215163946_email.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Migrations\\20260215163946_email.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Migrations\\20260215163946_email.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Migrations\\20260215163946_email.cs",
+              "RelativeToolTip": "Gym Management System\\Migrations\\20260215163946_email.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T16:39:51.344Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "IAuthenticationService.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Services\\IAuthenticationService.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Services\\IAuthenticationService.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Services\\IAuthenticationService.cs",
+              "RelativeToolTip": "Gym Management System\\Services\\IAuthenticationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAIwAsAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T16:32:23.83Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "20260215063144_migo.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Migrations\\20260215063144_migo.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Migrations\\20260215063144_migo.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Migrations\\20260215063144_migo.cs",
+              "RelativeToolTip": "Gym Management System\\Migrations\\20260215063144_migo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T06:31:45.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "PaymentDto.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\DTO\\PaymentDto.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\DTO\\PaymentDto.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\DTO\\PaymentDto.cs",
+              "RelativeToolTip": "Gym Management System\\DTO\\PaymentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T05:51:57.226Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "DietMealRepo.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Repositories\\DietMealRepo.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Repositories\\DietMealRepo.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Repositories\\DietMealRepo.cs",
+              "RelativeToolTip": "Gym Management System\\Repositories\\DietMealRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T02:58:26.52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "IAdminService.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Services\\IAdminService.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Services\\IAdminService.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Services\\IAdminService.cs",
+              "RelativeToolTip": "Gym Management System\\Services\\IAdminService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T21:43:36.281Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "INotificationRepo.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Repositories\\INotificationRepo.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Repositories\\INotificationRepo.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Repositories\\INotificationRepo.cs",
+              "RelativeToolTip": "Gym Management System\\Repositories\\INotificationRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T21:00:04.102Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "NotificationRepo.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Repositories\\NotificationRepo.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Repositories\\NotificationRepo.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Repositories\\NotificationRepo.cs",
+              "RelativeToolTip": "Gym Management System\\Repositories\\NotificationRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T21:00:24.296Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "NotificationService.cs",
+              "DocumentMoniker": "F:\\projects\\Gym Management System\\Gym Management System\\Services\\NotificationService.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Services\\NotificationService.cs",
+              "ToolTip": "F:\\projects\\Gym Management System\\Gym Management System\\Services\\NotificationService.cs",
+              "RelativeToolTip": "Gym Management System\\Services\\NotificationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T20:42:41.633Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 16,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
